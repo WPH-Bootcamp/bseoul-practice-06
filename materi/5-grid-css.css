@@ -1,0 +1,77 @@
+/* GRID CONTAINER */
+div.container {
+  display: grid;
+  gap: 10px;
+  /* 1. Grid Template Columns */
+  grid-template-columns: 1fr 2fr;
+  /* 2. Grid Template Rows */
+  grid-template-rows: repeat(2, 200px); /* 200px keluar 2 kali */
+  height: 80vh;
+}
+
+div.container div.kotak {
+  width: 100%;
+  height: 100%;
+  background-color: salmon;
+  font-size: 30px;
+  color: white;
+  line-height: 100px;
+  text-align: center;
+}
+
+/* 2. GRID TEMPLATE AREAS */
+div.container-areas {
+  text-align: center;
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  grid-template-rows: 100px 200px;
+  grid-template-areas:
+    "header header header"
+    "sidebar content content"
+    "footer footer footer";
+}
+
+header {
+  background-color: salmon;
+  grid-area: header;
+}
+aside {
+  background-color: darkred;
+  color: white;
+  grid-area: sidebar;
+}
+main {
+  background-color: cyan;
+  grid-area: content;
+}
+footer {
+  background-color: pink;
+  grid-area: footer;
+}
+
+/* GRID ITEMS */
+div.container-items {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: 1fr 2fr;
+  grid-template-rows: repeat(2, 200px);
+  height: 80vh;
+}
+
+div.container-items div.kotak-items {
+  width: 100%;
+  height: 100%;
+  background-color: salmon;
+  font-size: 30px;
+  color: white;
+  line-height: 100px;
+  text-align: center;
+}
+
+div.container-items div.item1 {
+  grid-column: 1/3;
+}
+
+div.container-items div.item3 {
+  grid-row: 2/4;
+}

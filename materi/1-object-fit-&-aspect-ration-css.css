@@ -1,0 +1,58 @@
+/* body {
+  height: 300dvh;
+} */
+
+.box {
+  width: 300px;
+  height: 200px;
+  border: 10px solid #333;
+}
+
+.gambar {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 1 / 1;
+}
+
+.fill {
+  object-fit: fill;
+}
+
+.contain {
+  object-fit: contain;
+}
+
+.cover {
+  object-fit: cover;
+  object-position: top center;
+}
+
+.none {
+  object-fit: none;
+}
+
+.scale-down {
+  object-fit: scale-down;
+}
+
+.aspect-ratio {
+  width: 300px;
+  background-color: lightblue;
+  aspect-ratio: 1/1;
+}
+
+/* MENGGUNAKAN OBJECT FIT BERSAMA DENGAN ASPECT RATIO */
+.aspect-ratio-example {
+  border: 10px solid red;
+  aspect-ratio: 16 / 9;
+  width: 500px;
+  /* height = (9 / 16) * 500px = 281.25px */
+}
+
+.aspect-ratio-example img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+}

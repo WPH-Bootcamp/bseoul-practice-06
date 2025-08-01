@@ -1,0 +1,36 @@
+:root {
+  --bg-color: lightblue;
+  --main-text-color: white;
+  --main-padding: 10px;
+  --main-width: 100%;
+  --main-height: 100px;
+  --main-font-size: 30px;
+  --main-font-weight: 700;
+  --ucup-color: black;
+
+  /* BUTTON */
+  --button-width: 100px;
+  --button-height: 20px;
+  --button-radius: 360px;
+  --button-padding: 10px;
+
+  /* TEXT */
+  --text-size: 16px;
+  --text-color-primary: blue;
+  --text-color-danger: red;
+  --text-color-light: white;
+  --text-color-dark: black;
+}
+
+div {
+  background-color: var(--bg-color);
+  color: var(--main-text-color);
+  width: var(--main-width);
+  height: var(--main-height);
+}
+
+div p {
+  font-size: var(--main-font-size);
+  font-weight: var(--main-font-weight);
+  color: var(--ucup-color);
+}

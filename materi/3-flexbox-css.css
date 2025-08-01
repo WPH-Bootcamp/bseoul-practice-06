@@ -1,0 +1,89 @@
+body {
+  height: 500dvh;
+}
+
+.kotak {
+  width: 200px;
+  height: 200px;
+  background-color: lightcoral;
+  margin: 10px;
+  line-height: 200px;
+  text-align: center;
+  font-size: 30px;
+}
+
+.container {
+  background-color: aqua;
+  height: 200dvh;
+  display: flex;
+
+  /* 
+  FLEX DIRECTION : MENENTUKAN ARAH DARI ITEMS
+
+  VALUE :
+  1. row (default) : kiri ke kanan
+  2. row-reverse : kanan ke kiri
+  3. column : atas ke bawah
+  4. column-reverse : bawah ke atas
+  */
+  flex-direction: row;
+
+  /* 
+  FLEX WRAP : MEMBUNGKUS ITEMS 
+  
+  VALUE :
+  1. nowrap : tidak dibungkus
+  2. wrap : dibungkus
+  3. wrap-reverse : dibungkus tapi berbalik arah
+  */
+  flex-wrap: wrap;
+
+  /* 
+  FLEX FLOW : SHORTHAND DARI FLEX DIRECTION & WRAP 
+  
+  STRUKTUR NYA :
+  flex-flow : flex-direction flex-wrap;
+  */
+  flex-flow: row wrap;
+
+  /* 
+  JUSTIFY CONTENT : MENGATUR DISTRIBUSI ITEMS SEPANJANG MAIN AXIS (HORIZONTAL)  
+
+  VALUE :
+  1. flex-start : mulai dari kiri
+  2. flex-end : mulai dari kanan
+  3. center : ditengah
+  4. space-between : ruang diantara item sama besar
+  5. space-around : ruang diantara item + ruang di pinggir setengahnya
+  6. space-evenly : semua ruang sama besar
+  */
+  justify-content: space-evenly;
+
+  /* 
+  ALIGN ITEMS :  MENGATUR DISTRIBUSI ITEMS SEPANJANG CROSS AXIS (VERTIKAL)
+  
+  VALUE :
+  1. stretch (default) : items stretch agar tinggi nya sama
+  2. flex-start : atas
+  3. flex-end : bawah
+  4. center : ditengah
+  5. baseline : rata ke baseline text (WAJIB ADA TEXT)
+  */
+  align-items: center;
+}
+
+.flex-container {
+  display: flex;
+  height: 100dvh;
+  background-color: #f1f1;
+}
+
+.flex-container > div {
+  background-color: dodgerblue;
+  color: white;
+  width: 100px;
+  margin: 10px;
+  text-align: center;
+  line-height: 75px;
+  font-size: 35px;
+}
